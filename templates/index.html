@@ -1,0 +1,35 @@
+﻿<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%232077ed' d='M12 0 23 6v12L12 24 1 18V6Z'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SiteVision 3D | 3D現場点検・管理システム</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<script type="importmap">{"imports":{"three":"/static/vendor/three.module.min.js"}}</script>
+<script type="module" src="/static/js/main.js"></script>
+</head>
+<body>
+<header><strong><svg width="36" height="38" viewBox="0 0 36 38" fill="none" stroke="#50adff" stroke-width="3"><path d="M18 2 34 11 18 20 2 11Z M2 16v11l13 8V24Z M34 16v11l-13 8V24Z"/></svg>SiteVision <em>3D</em></strong>
+<span data-t="subtitle"></span><div class="spacer"></div><div id="languages"><button id="ja">日本語</button><button id="en">EN</button></div><button id="about" data-t="about" data-icon="info"></button></header>
+<main>
+<section class="bar"><h1 data-t="title"></h1><div class="spacer"></div><a href="/records.csv" data-icon="download" data-t="csv"></a><button id="add" class="primary" data-icon="plus" data-t="add"></button></section>
+<section id="stats"></section>
+<div class="layout">
+<section class="panel viewer">
+<div class="bar"><h2 data-icon="cube" data-t="view"></h2><div class="spacer"></div><button id="tags" data-icon="tag" data-t="labels" aria-pressed="true"></button><button id="expand" data-icon="expand"></button></div>
+<div id="stage">
+<div id="labels"></div>
+<div class="site"><i></i> <span data-t="site"></span></div>
+<div class="tools"><button id="reset" data-icon="home"></button><button id="plus" data-icon="plus"></button><button id="minus" data-icon="minus"></button></div>
+<div id="hint" data-t="hint"></div>
+</div></section>
+<section class="panel inventory">
+<div class="bar"><h2 data-icon="list" data-t="list"></h2><span id="count"></span></div>
+<div class="filters"><label><span data-icon="search"></span><input type="search" id="query"></label><select id="filter"></select></div>
+<div id="rows"></div>
+</section></div>
+<footer>SiteVision 3D &nbsp; v1.0 <span class="spacer"></span>© DAS DHARAM KUMAR</footer>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog><div id="toast" role="alert" hidden></div>
+</body></html>
